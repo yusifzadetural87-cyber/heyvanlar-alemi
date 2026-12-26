@@ -1,0 +1,166 @@
+/* ===== 1. Ümumi qaydalar ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    color: #a2501e;
+    line-height: 1.6;
+}
+.konteyner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+img {
+    max-width: 100%;
+    display: block;
+    border-radius: 12px;
+}
+
+/* ===== 2. Header ===== */
+.ust {
+    background-color: #67300d;
+    padding: 16px 0;
+}
+.ust-ici {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.logo {
+    color: #E8A15A;
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+}
+.menyu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+}
+
+.menyu a {
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* ===== 3. Hero və iki sütun ===== */
+.iki-sutun {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 48px;
+}
+.iki-sutun > div {
+    flex: 1;
+    min-width: 280px;
+}
+.hero {
+    padding: 80px 0;
+}
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+}
+.hero p {
+    margin: 16px 0 24px;
+}
+
+/* ===== 4. Düymə (link düymə kimi) ===== */
+.duyme {
+    display: inline-block;
+    background-color: #C8692B;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+.duyme:hover {
+    background-color: #A4521E;
+}
+
+/* ===== 5. Bölmələr və kartlar ===== */
+.bolme {
+    padding: 64px 0;
+}
+.bolme-acig {
+    background-color: #F7EFE6;
+}
+h1 {
+    font-size: 36px;
+    margin-bottom: 24px;
+}
+h2 {
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+.kartlar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.kart {
+    flex: 1;
+    min-width: 240px;
+    background-color: white;
+    border: 1px solid #E5D6C6;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+/* ===== 6. Footer ===== */
+.alt {
+    background-color: #513422;
+    color: #F7EFE6;
+    padding: 48px 0 16px;
+}
+.alt-ici {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 32px;
+}
+.alt-son {
+    text-align: center;
+    margin-top: 32px;
+    color: #B9A797;
+}
+
+/* ===== 7. Cədvəl (maraqlarim.html) ===== */
+table {
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid #E5D6C6;
+    padding: 8px 16px;
+}
+th {
+    background-color: #2B1D14;
+    color: white;
+}
+
+/* ===== 8. Forma (yaz-bize.html) ===== */
+input, select, textarea {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+}
+button {
+    background-color: #C8692B;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #A4521E;
+}
