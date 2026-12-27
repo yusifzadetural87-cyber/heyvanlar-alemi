@@ -164,3 +164,20 @@ button {
 button:hover {
     background-color: #A4521E;
 }
+.cedvel-qutu { 
+    overflow-x: auto;
+}
+.cedvel { 
+    width: 100%; background-color: rgb(231, 222, 222);
+}
+.cedvel th, .cedvel td {
+    text-align: left; padding: 12px 16px; 
+}
+.cedvel tbody tr:nth-child(even) { 
+    background-color: #f0b976;
+}
+.forma { display: flex; flex-direction: column; gap: 8px; max-width: 480px; }
+.forma input, .forma select, .forma textarea { width: 100%; margin: 0; font: inherit; }
+.forma input[type="radio"], .forma input[type="checkbox"] { display: inline; width: auto; }
+.forma input:focus, .forma select:focus, .forma textarea:focus { outline: 2px solid #C8692B; }
+.forma button { align-self: flex-start; }
