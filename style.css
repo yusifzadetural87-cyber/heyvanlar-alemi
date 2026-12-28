@@ -176,8 +176,64 @@ button:hover {
 .cedvel tbody tr:nth-child(even) { 
     background-color: #f0b976;
 }
-.forma { display: flex; flex-direction: column; gap: 8px; max-width: 480px; }
-.forma input, .forma select, .forma textarea { width: 100%; margin: 0; font: inherit; }
-.forma input[type="radio"], .forma input[type="checkbox"] { display: inline; width: auto; }
-.forma input:focus, .forma select:focus, .forma textarea:focus { outline: 2px solid #C8692B; }
-.forma button { align-self: flex-start; }
+.forma {
+    display: flex; flex-direction: column; gap: 8px; max-width: 480px;
+}
+.forma input, .forma select, .forma textarea{
+    width: 100%; margin: 0; font: inherit;
+}
+.forma input[type="radio"], .forma input[type="checkbox"] {
+    display: inline; width: auto;
+}
+.forma input:focus, .forma select:focus, .forma textarea:focus {
+    outline: 2px solid #C8692B;
+}
+.forma button {
+    align-self: flex-start;
+}
+.ust {
+    position:sticky; top: 0; z-index:10; 
+}
+section {
+    scroll-margin-top: 80px;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+
+.kart {
+    position: relative;
+}
+.nisan {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background-color: #C8692B;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.yuxari {
+    position: fixed;
+    right: 24px; 
+    bottom: 24px; 
+    width: 48px; 
+    height: 48px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    background-color: #2B1D14; 
+    color: white; 
+    border-radius: 50%; 
+    text-decoration: none; 
+    font-size: 24px; 
+}
+
+
+.teklif {
+    padding-top: 24px; 
+    padding-bottom: 24px;
+}
